@@ -11,7 +11,7 @@ Package.onUse(function _(api) {
 
     api.use([
         'check',
-        'reywood:publish-composite@1.7.3',
+        'reywood:publish-composite@1.7.3 || 2.0.0',
         'socialize:user-blocking@1.0.6',
         'socialize:requestable@1.0.6',
     ]);
